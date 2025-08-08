@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <h1>Cameron Chung &mdash; Software Engineer</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <img src="images/profile-pic.png" alt="Cameron Chung's Profile Picture" class="profile-pic" />
+    <h1>Welcome to My Portfolio</h1>
+    <p>A passionate full-stack web developer</p>
+  </section>
+
+   <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate software engineer specializing in building modern mobile and web applications. 
+      With 5+ years of hands-on experience in full-stack development and a strong foundation in computer science, I thrive on solving complex problems and delivering high-quality software solutions.
+      My expertise includes React, Node.js, and various front-end technologies. I have a keen interest in user experience and performance optimization, ensuring that applications are not only functional but also enjoyable to use.
+      I enjoy working with technologies like HTML, CSS, JavaScript, React, Python and Node.js.
+    </p>
+  </section>    
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <img src="images/coffee-menu.png" alt="Portfolio Website Screenshot">
+      <p>This is a mobile app for ordering coffee. I have used React Native to build this app.</p>
+       <a href="https://github.com/chunky89/GeoCofeeApp" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h3>Weather App</h3>
+      <img src="images/weather-app.png" alt="Weather App Screenshot">
+      <p>Real-time weather data using OpenWeatherMap API.</p>
+      <a href="https://github.com/chunky89/weather-pro" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h3>Fee Management App</h3>
+      <img src="images/fee-management-app.png" alt="Fee Management App Screenshot">
+      <p>Manage and track fees with this intuitive application.</p>
+      <a href="https://github.com/chunky89/fee-managements-system" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="form-message"></p>
+    </form>
+  </section>
+
+<section id="skills">
+             <h2>Skills</h2>
+            <div id="skills-container">
+            <i class="fab fa-html5"></i>
+            <i class="fab fa-css3-alt"></i>
+            <i class="fab fa-js"></i>
+            <i class="fab fa-react"></i>
+            <i class="fab fa-node-js"></i>
+            <i class="fab fa-bootstrap"></i> 
+            <i class="fab fa-git"></i>
+            <i class="fab fa-chrome"></i>
+            <i class="fas fa-terminal"></i>
+            <i class="fab fa-python"></i>
+            <i class="fab fa-npm"></i>
+            <i class="fab fa-github"></i>
+        </div>
+      </section>
+
+
+
+  <footer>
+    <p>&copy; 2025 Cameron Chung</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
